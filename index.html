@@ -3,183 +3,502 @@
   <head>
     <meta charset="UTF-8" />
     <title>Dahr – Privacy Policy</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
     <meta name="theme-color" content="#222222" />
+    <meta
+      name="description"
+      content="Privacy Policy for the Dahr Android application (com.dahrbld.dahr) — Quran, Hadith, Prayer Times, Qibla Compass, and Islamic Learning Academy."
+    />
     <style>
+      :root {
+        --bg: #181714;
+        --surface: #22201c;
+        --surface-elevated: #2a2722;
+        --border: rgba(212, 175, 55, 0.22);
+        --border-subtle: rgba(255, 255, 255, 0.1);
+        --text-primary: #f6f2e8;
+        --text-body: #d8d2c5;
+        --text-muted: #9e9788;
+        --accent: #d4af37;
+        --accent-soft: rgba(212, 175, 55, 0.14);
+        --green: #34d399;
+        --green-soft: rgba(52, 211, 153, 0.12);
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
       html,
       body {
         margin: 0;
         padding: 0;
-        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-        background: #222222;
-        color: #e5e7eb;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
+          'Helvetica Neue', Arial, sans-serif;
+        background: radial-gradient(circle at top center, #27241d 0%, var(--bg) 52%);
+        color: var(--text-body);
+        -webkit-font-smoothing: antialiased;
+        min-height: 100vh;
       }
+
       .page {
-        max-width: 800px;
+        max-width: 820px;
         margin: 0 auto;
-        padding: 32px 16px 48px;
+        padding: 36px 20px 64px;
       }
-      h1 {
-        font-size: 2rem;
-        margin-bottom: 0.25rem;
-        color: #f9fafb;
+
+      .hero {
+        background: linear-gradient(160deg, #27241e 0%, #1e1c18 100%);
+        border: 1px solid var(--border);
+        border-radius: 22px;
+        padding: 28px 24px;
+        box-shadow: 0 12px 36px rgba(0, 0, 0, 0.35);
+        margin-bottom: 24px;
       }
+
+      .brand-row {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+        margin-bottom: 16px;
+      }
+
+      .logo-badge {
+        width: 56px;
+        height: 56px;
+        border-radius: 16px;
+        background: #222222;
+        border: 1px solid var(--border);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+        box-shadow: 0 4px 14px rgba(0, 0, 0, 0.4);
+      }
+
+      .brand-title {
+        margin: 0;
+        font-size: 1.75rem;
+        line-height: 1.2;
+        color: var(--text-primary);
+        letter-spacing: -0.02em;
+      }
+
+      .meta {
+        margin: 6px 0 0;
+        font-size: 0.88rem;
+        color: var(--text-muted);
+      }
+
+      .intro {
+        margin: 0 0 18px;
+        line-height: 1.65;
+        font-size: 0.98rem;
+        color: var(--text-body);
+      }
+
+      .badges {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+      }
+
+      .badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        padding: 6px 12px;
+        border-radius: 999px;
+        font-size: 0.8rem;
+        font-weight: 600;
+        background: var(--accent-soft);
+        color: var(--accent);
+        border: 1px solid var(--border);
+      }
+
+      .badge.green {
+        background: var(--green-soft);
+        color: var(--green);
+        border-color: rgba(52, 211, 153, 0.28);
+      }
+
+      .callout {
+        background: var(--surface);
+        border: 1px solid rgba(52, 211, 153, 0.35);
+        border-left: 4px solid var(--green);
+        border-radius: 14px;
+        padding: 16px 18px;
+        margin: 0 0 24px;
+      }
+
+      .callout p {
+        margin: 0;
+        line-height: 1.6;
+        font-size: 0.95rem;
+      }
+
+      .highlight {
+        color: var(--green);
+        font-weight: 700;
+      }
+
+      .section {
+        background: var(--surface);
+        border: 1px solid var(--border-subtle);
+        border-radius: 18px;
+        padding: 22px 22px;
+        margin-bottom: 16px;
+      }
+
       h2 {
-        margin-top: 1.75rem;
-        margin-bottom: 0.5rem;
-        font-size: 1.25rem;
-        color: #f9fafb;
+        margin: 0 0 12px;
+        font-size: 1.15rem;
+        color: var(--accent);
+        letter-spacing: -0.01em;
+        display: flex;
+        align-items: center;
+        gap: 8px;
       }
+
       p {
-        line-height: 1.6;
-        margin: 0.25rem 0 0.75rem;
+        line-height: 1.68;
+        margin: 0 0 10px;
+        font-size: 0.95rem;
       }
+
+      p:last-child {
+        margin-bottom: 0;
+      }
+
       ul {
-        margin: 0.25rem 0 0.75rem 1.25rem;
-        padding: 0;
+        margin: 6px 0 10px 0;
+        padding-left: 20px;
       }
+
+      ul:last-child {
+        margin-bottom: 0;
+      }
+
       li {
-        margin: 0.15rem 0;
-        line-height: 1.6;
+        margin: 6px 0;
+        line-height: 1.65;
+        font-size: 0.95rem;
       }
+
+      strong {
+        color: var(--text-primary);
+      }
+
+      code {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 0.84rem;
+        background: var(--surface-elevated);
+        color: var(--accent);
+        padding: 2px 6px;
+        border-radius: 6px;
+        border: 1px solid var(--border-subtle);
+      }
+
+      .perm-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 12px;
+        margin-top: 12px;
+      }
+
+      .perm-card {
+        background: var(--surface-elevated);
+        border: 1px solid var(--border-subtle);
+        border-radius: 14px;
+        padding: 14px 16px;
+      }
+
+      .perm-title {
+        font-size: 0.92rem;
+        font-weight: 700;
+        color: var(--text-primary);
+        margin: 0 0 4px;
+      }
+
+      .perm-tag {
+        display: inline-block;
+        font-size: 0.72rem;
+        font-weight: 600;
+        color: var(--accent);
+        background: var(--accent-soft);
+        padding: 2px 8px;
+        border-radius: 999px;
+        margin-bottom: 8px;
+      }
+
+      .perm-card p {
+        font-size: 0.88rem;
+        color: var(--text-body);
+        margin: 0;
+      }
+
       a {
-        color: #38bdf8;
+        color: var(--accent);
         text-decoration: none;
+        font-weight: 600;
       }
+
       a:hover {
         text-decoration: underline;
       }
-      .meta {
-        font-size: 0.85rem;
-        color: #9ca3af;
-        margin-bottom: 1.5rem;
+
+      .footer {
+        text-align: center;
+        margin-top: 28px;
+        font-size: 0.84rem;
+        color: var(--text-muted);
       }
-      .highlight {
-        color: #22c55e;
-        font-weight: 600;
-      }
-      .card {
-        background: #222222;
-        border-radius: 12px;
-        padding: 18px 16px;
-        border: 1px solid rgba(255, 255, 255, 0.4);
-        margin-top: 1rem;
-        box-shadow: 0 2px 8px rgba(5, 5, 5, 0.6);
+
+      @media (max-width: 560px) {
+        .page {
+          padding: 20px 14px 48px;
+        }
+        .hero,
+        .section {
+          padding: 18px 16px;
+        }
+        .brand-title {
+          font-size: 1.45rem;
+        }
       }
     </style>
   </head>
   <body>
-    <div class="page">
-      <h1>Dahr – Privacy Policy</h1>
-      <p class="meta">Last updated: 8 June 2026</p>
+    <main class="page">
+      <header class="hero">
+        <div class="brand-row">
+          <div class="logo-badge" aria-hidden="true">
+            <svg width="32" height="32" viewBox="0 0 64 64" fill="none">
+              <path
+                d="M12 14L32 24L52 14V36C52 38 50.8 39.8 49 40.7L32 49L15 40.7C13.2 39.8 12 38 12 36V14Z"
+                stroke="#FFFFFF"
+                stroke-width="3.6"
+                stroke-linejoin="round"
+              />
+              <path d="M32 24V49" stroke="#FFFFFF" stroke-width="3.6" stroke-linecap="round" />
+              <path
+                d="M23 44.5L14 55V50L20 43"
+                stroke="#FFFFFF"
+                stroke-width="3.4"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M41 44.5L50 55V50L44 43"
+                stroke="#FFFFFF"
+                stroke-width="3.4"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </div>
+          <div>
+            <h1 class="brand-title">Dahr – Privacy Policy</h1>
+            <p class="meta">
+              Last updated: December 2, 2026 &middot; Package: <code>com.dahrbld.dahr</code> &middot; Version 1.1.14
+            </p>
+          </div>
+        </div>
 
-      <p>
-        This Privacy Policy explains how the Dahr mobile application (the “App”) handles your
-        information. Dahr is a Quran and Hadith reading and listening app.
-      </p>
+        <p class="intro">
+          This Privacy Policy explains how the <strong>Dahr</strong> Android application (“the App”)
+          handles your information. Dahr is a privacy-first Islamic companion featuring the Noble
+          Quran, 15-Line Hifz Mushaf, Hadith collections, Makharij &amp; Tajweed Learning Academy,
+          daily Prayer Times, Qibla Compass, Namaz Tracker, Tasbeeh Counter, and Zakat Estimator.
+        </p>
 
-      <div class="card">
+        <div class="badges">
+          <span class="badge green">No Personal Data Collected</span>
+          <span class="badge">No Account Required</span>
+          <span class="badge">No Ads or Trackers</span>
+          <span class="badge">HTTPS Encrypted Only</span>
+        </div>
+      </header>
+
+      <div class="callout">
         <p>
-          <span class="highlight">Important:</span> At this time, the App does not collect, store or
-          sell any personally identifiable information (PII) from users.
+          <span class="highlight">Google Play Data Safety Summary:</span> Dahr does
+          <strong>not</strong> collect, store on external servers, sell, or share any personally
+          identifiable information (PII). There are no advertisements, no user accounts, and no
+          third-party analytics or tracking SDKs in the App.
         </p>
       </div>
 
-      <h2>1. Information We Do Not Collect</h2>
-      <p>
-        Dahr is designed to work primarily offline with Quran and Hadith content stored locally on
-        your device. The App:
-      </p>
-      <ul>
-        <li>Does not require you to create an account or log in.</li>
-        <li>
-          Does not ask for your name, email address, phone number, or any similar personal details.
-        </li>
-        <li>Does not track your identity or build any kind of user profile.</li>
-      </ul>
+      <section class="section">
+        <h2>1. Information We Do Not Collect</h2>
+        <p>
+          Dahr is engineered to work locally on your device without tracking who you are. The App:
+        </p>
+        <ul>
+          <li>Does not require registration, sign-in, or an account.</li>
+          <li>Does not collect your name, email address, phone number, contacts, or device IDs.</li>
+          <li>Does not include third-party advertising networks, behavioral analytics, or profiling SDKs.</li>
+          <li>Does not upload your reading activity, bookmarks, notes, prayers, or Zakat figures to any server.</li>
+        </ul>
+      </section>
 
-      <h2>2. Data Stored on Your Device</h2>
-      <p>
-        The App may store some settings and reading-related information locally on your device to
-        improve your experience, such as:
-      </p>
-      <ul>
-        <li>Current surah, ayah, book, chapter or hadith position.</li>
-        <li>Bookmarks, personal journal reflections, and recently viewed items.</li>
-        <li>
-          Theme and appearance settings (dark/light mode, font size, font selection, language
-          choices).
-        </li>
-        <li>Preferences for Arabic-only mode or translations.</li>
-        <li>Last known location coordinates (strictly for calculating Qibla and prayer times locally).</li>
-      </ul>
-      <p>
-        This information stays on your device and is not sent to our servers. You can usually clear
-        this data by uninstalling the App or using your device’s app storage settings.
-      </p>
+      <section class="section">
+        <h2>2. Data Stored Locally on Your Device</h2>
+        <p>
+          To provide a fast, offline-ready experience, Dahr stores your personal preferences and
+          study records strictly inside local Android storage (Room database and Jetpack DataStore):
+        </p>
+        <ul>
+          <li>Last-read Surah, Ayah, 15-Line Mushaf page, and active Hadith book or chapter.</li>
+          <li>Custom bookmark folders, saved Ayahs, saved Hadiths, and personal verse study notes.</li>
+          <li>Reading statistics, daily Namaz checklist logs, Tasbeeh counter sessions, and Learning Academy mastery progress.</li>
+          <li>Display preferences (theme mode, Arabic/translation fonts, text sizing, Tajweed colors, and script mode).</li>
+          <li>Selected city or last-detected approximate coordinates used solely on-device to calculate Prayer Times and Qibla direction.</li>
+          <li>Optional Zakat estimator inputs (calculated entirely offline on your device and never transmitted).</li>
+          <li>Cached Quran surahs, mushaf pages, and Hadith chapters downloaded for offline reading.</li>
+        </ul>
+        <p>
+          This data stays exclusively on your device. If Android Auto Backup is enabled on your
+          phone, standard Android system backup may back up your app preferences and database to
+          your personal Google account under Google’s system controls.
+        </p>
+      </section>
 
-      <h2>3. Permissions and How They Are Used</h2>
-      <p>
-        Depending on your platform and configuration, Dahr may request some system permissions.
-        These are used only to provide the App’s core features. We do not use these permissions to access your personal files, contacts, or any unrelated data:
-      </p>
-      <ul>
-        <li>
-          <strong>Location</strong> – to accurately calculate daily prayer times and the Qibla compass direction. Your location data is processed locally on your device and is never sent to our servers, tracked, or sold to third parties.
-        </li>
-        <li>
-          <strong>Network / Internet access</strong> – to load or stream audio recitations, fetch daily AI-generated Tafsir/explanations, or retrieve additional Quran/Hadith data.
-        </li>
-        <li>
-          <strong>Storage / Files access</strong> – to temporarily cache recitations or images (for
-          example, when you share a screenshot of the current screen).
-        </li>
-        <li>
-          <strong>Audio & Background Playback</strong> – to play Quran recitations. The app uses background services to ensure uninterrupted audio playback even when your screen is turned off or the app is minimized.
-        </li>
-        <li>
-          <strong>Notifications</strong> – to display a media player in your device's notification drawer, allowing you to easily play, pause, or stop audio while the app is running in the background.
-        </li>
-      </ul>
+      <section class="section">
+        <h2>3. Permissions &amp; Device Features Used</h2>
+        <p>
+          Dahr follows strict least-privilege Android permissions. We never request broad file or
+          media storage permissions (<code>READ_EXTERNAL_STORAGE</code> / <code>READ_MEDIA_*</code>)
+          or precise background location.
+        </p>
 
-      <h2>4. Sharing and Screenshots</h2>
-      <p>
-        Dahr may allow you to share ayahs, hadiths, or personal reflections as text, and in some versions, to share a
-        screenshot of the current reading screen. When you use the share feature:
-      </p>
-      <ul>
-        <li>The selected content (text or image) is passed to the native share sheet of your device.</li>
-        <li>You choose the destination app (e.g., messaging, email, social media).</li>
-        <li>We do not receive or store the content you share.</li>
-      </ul>
+        <div class="perm-grid">
+          <div class="perm-card">
+            <p class="perm-title">Approximate Location</p>
+            <span class="perm-tag">Optional &middot; ACCESS_COARSE_LOCATION</span>
+            <p>
+              Requested only when you tap <strong>GPS Detect</strong> to compute daily Prayer Times
+              and Qibla direction directly on your device. Coordinates are never sent to our servers.
+              You can select your city manually at any time without granting location access.
+            </p>
+          </div>
 
-      <h2>5. Third‑Party Services</h2>
-      <p>
-        The App may use device-level or platform features (for example, for sharing or filesystem
-        access). These features run on your device as part of the App and do not send your personal
-        information to us. The App also utilizes external APIs (such as Gemini or Groq) solely to generate the daily Tafsir and Hadith explanations; these requests only contain the textual content of the scripture, not your personal data.
-      </p>
+          <div class="perm-card">
+            <p class="perm-title">Notifications</p>
+            <span class="perm-tag">Optional &middot; POST_NOTIFICATIONS</span>
+            <p>
+              Requested on Android 13+ only if you enable Prayer Time Reminder Alarms. Used solely
+              to deliver local on-device prayer alerts scheduled through Android’s AlarmManager.
+            </p>
+          </div>
 
-      <h2>6. Children’s Privacy</h2>
-      <p>
-        Dahr is intended to be suitable for users of all ages and does not knowingly collect
-        personal information from children. Because we do not collect personal data, we do not have
-        any way to identify or track child users.
-      </p>
+          <div class="perm-card">
+            <p class="perm-title">Internet &amp; Network State</p>
+            <span class="perm-tag">Standard &middot; INTERNET / ACCESS_NETWORK_STATE</span>
+            <p>
+              Used over encrypted HTTPS connections only to fetch Quran texts, translations, tafsir
+              editions, audio recitations, and Hadith chapters when not already cached offline.
+            </p>
+          </div>
 
-      <h2>7. Changes to This Privacy Policy</h2>
-      <p>
-        We may update this Privacy Policy to reflect changes in the App or in legal requirements.
-        When we do, we will update the “Last updated” date at the top of this page. Continued use of
-        the App after changes are published means you accept the updated Policy.
-      </p>
+          <div class="perm-card">
+            <p class="perm-title">Vibration, Sensors &amp; Speech</p>
+            <span class="perm-tag">On-Device &middot; VIBRATE / Compass / TTS</span>
+            <p>
+              Used locally for optional Tasbeeh haptic feedback, Qibla compass orientation sensors,
+              and Android’s built-in Text-to-Speech pronunciation in the Learning Academy.
+            </p>
+          </div>
+        </div>
+      </section>
 
-      <h2>8. Contact</h2>
-      <p>
-        If you have any questions or concerns about this Privacy Policy or how Dahr handles your
-        information, please contact us at:
-      </p>
-      <p>Email: <a href="mailto:dahrapp@gmail.com">dahrapp@gmail.com</a></p>
-    </div>
+      <section class="section">
+        <h2>4. Public Content APIs &amp; Third-Party Services</h2>
+        <p>
+          When fetching uncached scripture, translations, tafsir, audio recitations, or Hadith
+          chapters, Dahr connects exclusively over <strong>encrypted HTTPS</strong> (cleartext HTTP
+          traffic is disabled) to publicly available Islamic content repositories:
+        </p>
+        <ul>
+          <li>
+            <strong>AlQuran.cloud API</strong> (<code>api.alquran.cloud</code>) — Quran text,
+            translations, tafsir editions, and search results.
+          </li>
+          <li>
+            <strong>Islamic Network Audio CDN</strong> (<code>cdn.islamic.network</code>) —
+            verse-by-verse Quran audio recitations.
+          </li>
+          <li>
+            <strong>Fawaz Ahmed Open Hadith API</strong> (<code>cdn.jsdelivr.net</code> and
+            <code>raw.githubusercontent.com</code>) — Hadith book collections and chapters.
+          </li>
+        </ul>
+        <p>
+          These requests contain only the scripture or audio resource being requested — never your
+          personal notes, location, or identity. As with any standard web request, the hosting CDN
+          may transiently process technical network metadata (such as IP address) solely to deliver
+          the requested files.
+        </p>
+      </section>
+
+      <section class="section">
+        <h2>5. Sharing, Backups &amp; User Data Control</h2>
+        <ul>
+          <li>
+            <strong>Sharing Verses, Hadiths &amp; Duas:</strong> When you copy or share content,
+            Dahr passes only the text you chose to Android’s native share sheet or clipboard. We do
+            not receive or track what you share.
+          </li>
+          <li>
+            <strong>Export &amp; Import Backups:</strong> Backup export (<code>dahr_backup.json</code>)
+            and import use Android’s zero-permission Storage Access Framework (SAF), giving you full
+            control over where your backup file is saved.
+          </li>
+          <li>
+            <strong>Deleting Your Data:</strong> You can clear downloaded offline caches inside the
+            app’s <strong>Offline Vault</strong>, or permanently remove all local data at any time
+            via Android’s <em>App Info &rarr; Clear Storage</em> or by uninstalling Dahr.
+          </li>
+        </ul>
+      </section>
+
+      <section class="section">
+        <h2>6. Children’s Privacy</h2>
+        <p>
+          Dahr is suitable for general audiences and families of all ages. Because Dahr does not
+          require accounts and does not collect personal information from any user, we do not
+          knowingly collect personal data from children under 13 (or the applicable age of digital
+          consent in your jurisdiction).
+        </p>
+      </section>
+
+      <section class="section">
+        <h2>7. Changes to This Privacy Policy</h2>
+        <p>
+          We may update this Privacy Policy from time to time to reflect app updates or legal
+          requirements. When changes are made, the “Last updated” date at the top of this page will
+          be revised. Continued use of Dahr after updates are published indicates acceptance of the
+          revised policy.
+        </p>
+      </section>
+
+      <section class="section">
+        <h2>8. Contact Us</h2>
+        <p>
+          If you have any questions, feedback, or privacy inquiries regarding Dahr, please contact
+          us at:
+        </p>
+        <p>
+          Email: <a href="mailto:dahrapp@gmail.com">dahrapp@gmail.com</a>
+        </p>
+      </section>
+
+      <footer class="footer">
+        &copy; 2026 Dahr &middot; Android Package <code>com.dahrbld.dahr</code>
+      </footer>
+    </main>
   </body>
 </html>
