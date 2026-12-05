@@ -303,7 +303,7 @@
           <div>
             <h1 class="brand-title">Dahr – Privacy Policy</h1>
             <p class="meta">
-              Last updated: December 2, 2026 &middot; Package: <code>com.dahrbld.dahr</code> &middot; Version 1.1.14
+              Last updated: December 5, 2026 &middot; Package: <code>com.dahrbld.dahr</code> &middot; Version 1.1.15
             </p>
           </div>
         </div>
@@ -390,8 +390,19 @@
             <p class="perm-title">Notifications</p>
             <span class="perm-tag">Optional &middot; POST_NOTIFICATIONS</span>
             <p>
-              Requested on Android 13+ only if you enable Prayer Time Reminder Alarms. Used solely
-              to deliver local on-device prayer alerts scheduled through Android’s AlarmManager.
+              Requested on Android 13+ when you enable Prayer Time Reminder Alarms or play Quran
+              audio in the background. Used strictly to deliver local on-device prayer alerts and
+              display status-bar audio playback controls.
+            </p>
+          </div>
+
+          <div class="perm-card">
+            <p class="perm-title">Background Audio Playback</p>
+            <span class="perm-tag">Media &middot; FOREGROUND_SERVICE_MEDIA_PLAYBACK / WAKE_LOCK</span>
+            <p>
+              Used only while you are actively listening to Quran recitations so audio continues
+              smoothly with lock-screen and status-bar controls when the screen is off or you switch
+              apps.
             </p>
           </div>
 
@@ -399,8 +410,9 @@
             <p class="perm-title">Internet &amp; Network State</p>
             <span class="perm-tag">Standard &middot; INTERNET / ACCESS_NETWORK_STATE</span>
             <p>
-              Used over encrypted HTTPS connections only to fetch Quran texts, translations, tafsir
-              editions, audio recitations, and Hadith chapters when not already cached offline.
+              Used over encrypted HTTPS connections only to fetch Quran texts, 15-Line Hifz pages,
+              translations, tafsir editions, audio recitations, and Hadith chapters when not already
+              cached offline.
             </p>
           </div>
 
@@ -424,8 +436,13 @@
         </p>
         <ul>
           <li>
-            <strong>AlQuran.cloud API</strong> (<code>api.alquran.cloud</code>) — Quran text,
-            translations, tafsir editions, and search results.
+            <strong>AlQuran.cloud API</strong> (<code>api.alquran.cloud</code> and
+            <code>cdn.alquran.cloud</code>) — Quran text, translations, tafsir editions, search
+            results, and fallback audio recitations.
+          </li>
+          <li>
+            <strong>Quran.com API v4</strong> (<code>api.quran.com</code>) — authentic 15-Line
+            Indian / Indo-Pak Hifz Mushaf page layouts and Para page mapping.
           </li>
           <li>
             <strong>Islamic Network Audio CDN</strong> (<code>cdn.islamic.network</code>) —
